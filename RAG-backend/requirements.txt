@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+
+python-dotenv
+pypdf
+
+langchain
+langchain-core
+langchain-text-splitters
+langchain-qdrant
+langchain-ollama
+
+qdrant-client
+
+python-multipart

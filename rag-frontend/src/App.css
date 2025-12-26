@@ -1,0 +1,110 @@
+/* Root layout */
+.app-container {
+  display: flex;
+  height: 100vh;
+  background: #f5f6f8;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Sidebar */
+.app-container > :first-child {
+  width: 260px;
+  padding: 16px;
+  background: #ffffff;
+  border-right: 1px solid #ddd;
+}
+
+/* Chat container */
+.chat-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Chat window */
+.chat-window {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  background: #fafafa;
+}
+
+/* Messages */
+.message {
+  max-width: 70%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.message.user {
+  background: #dbeafe;
+  align-self: flex-end;
+}
+
+.message.assistant {
+  background: #e5e7eb;
+  align-self: flex-start;
+}
+
+/* Chat input */
+.chat-input {
+  display: flex;
+  padding: 12px;
+  background: #ffffff;
+  border-top: 1px solid #ddd;
+}
+
+.chat-input textarea {
+  flex: 1;
+  resize: none;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.chat-input button {
+  margin-left: 12px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.chat-input button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Sidebar upload */
+.sidebar input[type="file"] {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.sidebar button {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  background: #6b7280;
+  color: white;
+  cursor: pointer;
+}
+
+#upload-button{
+  margin-top:20px;
+}
+
+#input-button{
+  margin-top:20px;
+  border-width: 2px;
+}
+.sidebar button:hover {
+  background: #4b5563;
+}
