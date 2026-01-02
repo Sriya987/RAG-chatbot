@@ -7,13 +7,14 @@ import { sendChat } from "./api/api";
 function App() {
   const [messages, setMessages] = useState([]);
   const [loading, setLoading] = useState(false);
+  const userId = "test_user";
 
   const handleSend = async (question) => {
     setMessages((prev) => [...prev, { role: "user", text: question }]);
     setLoading(true);
 
     try {
-      const res = await sendChat(question, "test_user");
+      const res = await sendChat(question, userId);
 
       setMessages((prev) => [
         ...prev,
@@ -31,7 +32,7 @@ function App() {
 
   return (
     <div className="app-container">
-      <Sidebar />
+      <Sidebar userId={userId} />
 
       <div className="chat-container">
         <ChatWindow messages={messages} />
